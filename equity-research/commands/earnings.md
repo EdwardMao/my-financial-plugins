@@ -37,7 +37,7 @@ Use `skill: "earnings-analysis"` to create the report:
    - 10-Q filing from SEC EDGAR
    - Earnings call transcript
    - Investor presentation/supplemental materials
-   - Consensus estimates (Bloomberg/FactSet)
+   - Consensus estimates (Yahoo Finance)
 
 2. **Beat/Miss Analysis**:
    - Revenue vs consensus: Beat/Miss by $X or X%
